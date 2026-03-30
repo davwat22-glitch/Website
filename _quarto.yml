@@ -1,4 +1,5 @@
-project:
+project: #this is a configuration file that serves (main purposes - 1. Structures website 
+            #is there a navbar or sidebar?) 
   type: website
 
 website:
@@ -7,7 +8,8 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - about.qmd 
+      - New proj 25 lolz.qmd #add new page
 
 format:
   html:
